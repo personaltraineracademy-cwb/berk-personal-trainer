@@ -6,7 +6,6 @@ const TITULOS: { texto: string; criativos: number[] }[] = [
   { texto: "Treino de coxa para aparecer na bermuda.", criativos: [2, 12, 13, 14, 15, 16] },
   { texto: "Você treina. O que falta para a coxa evoluir?", criativos: [3, 5, 17, 18, 19, 20, 21] },
   { texto: "Seu treino de coxa, comigo a distância.", criativos: [4, 22, 23, 24, 25, 26] },
-  { texto: "Treino de coxa a partir de R$\u00a0147 por mês.", criativos: [27, 28, 29, 30] },
 ];
 
 /*
@@ -19,7 +18,6 @@ export const scriptCriativo = `(function(){
   if (!n) return;
   var titulo = ${JSON.stringify(TITULOS)}.filter(function (t) { return t.criativos.indexOf(n) > -1; })[0];
   if (titulo) document.getElementById("titulo").textContent = titulo.texto;
-  if (n >= 27 && n <= 30) document.getElementById("desde").hidden = true;
   if (n === 26) document.getElementById("listaPlanos").classList.add("troca");
   var fim = encodeURIComponent(${JSON.stringify(FIM_DA_MENSAGEM)});
   var ref = encodeURIComponent(" (ref. " + ("0" + n).slice(-2) + ")");

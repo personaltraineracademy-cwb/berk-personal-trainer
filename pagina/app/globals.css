@@ -9,7 +9,7 @@
 html{-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.5 var(--fonte),system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--fundo);color:var(--tinta);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
-h1,h2,h3,.preco{font-stretch:80%;font-weight:750;letter-spacing:-.018em;word-spacing:.07em;line-height:1;text-wrap:balance}
+h1,h2,h3{font-stretch:80%;font-weight:750;letter-spacing:-.018em;word-spacing:.07em;line-height:1;text-wrap:balance}
 h2{font-size:clamp(2.6rem,11.4vw,5rem)}
 h3{font-size:1.75rem;line-height:1.05}
 p{text-wrap:pretty}
@@ -75,8 +75,6 @@ p{text-wrap:pretty}
 .planos.troca .premium{order:-1}
 .topo{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
 .topo h3{font-size:2rem}
-.preco{font-size:3.5rem;white-space:nowrap;line-height:.86}
-.preco small{font-size:1rem;font-weight:500;font-stretch:100%;letter-spacing:0}
 .itens{list-style:none;padding:0;margin:24px 0 26px;display:grid;gap:11px}
 .itens li{display:grid;grid-template-columns:22px 1fr;gap:10px;line-height:1.35}
 .itens li::before{content:"";width:7px;height:12px;border:solid var(--laranja);border-width:0 3px 3px 0;transform:rotate(42deg);margin:3px 0 0 6px}
@@ -119,14 +117,13 @@ details p{padding:0 38px 24px 2px;max-width:60ch;color:var(--suave)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 @media(max-width:350px),(max-height:680px) and (max-width:699px){.dito{padding-top:14px}.dito h1{font-size:2rem}.dito p{font-size:.9375rem;margin-top:8px}.dito .botao{margin-top:12px;min-height:54px}.logo{width:98px;margin-top:10px;margin-bottom:10px}}
-@media(max-width:350px){.topo h3{font-size:1.5rem}.preco{font-size:2.5rem}.plano{padding-left:18px;padding-right:18px}.abertura .foto img{object-position:50% 28%}}
+@media(max-width:350px){.topo h3{font-size:1.5rem}.plano{padding-left:18px;padding-right:18px}.abertura .foto img{object-position:50% 28%}}
 
 @media(min-width:700px){
   .dito .botao,.fecho .botao{width:auto}
   .planos{grid-template-columns:5fr 6fr;align-items:stretch}.planos.troca{grid-template-columns:6fr 5fr}
   .fecho p{max-width:none}
   .plano{padding:36px 34px 32px}
-  .preco{font-size:4.5rem}
   .trilho li{flex-basis:40%}
 }
 @media(min-width:700px){

@@ -9,7 +9,7 @@ export default function Abertura() {
       <div className="foto"><img src={fotoCapa.src} width={fotoCapa.width} height={fotoCapa.height} alt="Berk na academia, de short, com as coxas à mostra" fetchPriority="high" /></div>
       <div className="dito">
         <h1 id="titulo" suppressHydrationWarning>Treino de coxa com método, feito para o seu corpo.</h1>
-        <p>Treino online para homens que querem coxa definida, com suporte no WhatsApp.<span id="desde" suppressHydrationWarning> A partir de R$ 147 por mês.</span></p>
+        <p>Treino online para homens que querem coxa definida, com suporte no WhatsApp.</p>
         <BotaoZap plano="geral">Falar no WhatsApp</BotaoZap>
       </div>
     </header>

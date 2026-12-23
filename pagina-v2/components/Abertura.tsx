@@ -36,7 +36,7 @@ export default function Abertura() {
 
       <div className="dito">
         <h1 id="titulo" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: tituloPadrao }} />
-        <p>Treino online para homens que querem coxa definida, com suporte no WhatsApp.<span id="desde" suppressHydrationWarning> A partir de R$&nbsp;147 por mês.</span></p>
+        <p>Treino online para homens que querem coxa definida, com suporte no WhatsApp.</p>
         <BotaoZap plano="geral">Falar no WhatsApp</BotaoZap>
       </div>
 

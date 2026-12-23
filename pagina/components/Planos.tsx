@@ -6,7 +6,7 @@ export default function Planos() {
       <h2 className="surge">Quanto acompanhamento você quer?</h2>
       <div className="planos" id="listaPlanos" suppressHydrationWarning>
         <article className="plano">
-          <div className="topo"><h3>Smart</h3><p className="preco"><small>R$</small> 147<small>/mês</small></p></div>
+          <div className="topo"><h3>Smart</h3></div>
           <ul className="itens">
             <li>Treino personalizado com foco em coxa</li>
             <li>Suporte no WhatsApp</li>
@@ -15,7 +15,7 @@ export default function Planos() {
           <BotaoZap plano="Smart">Falar sobre o Smart</BotaoZap>
         </article>
         <article className="plano premium">
-          <div className="topo"><h3>Premium</h3><p className="preco"><small>R$</small> 197<small>/mês</small></p></div>
+          <div className="topo"><h3>Premium</h3></div>
           <ul className="itens">
             <li>Treino personalizado com foco em coxa</li>
             <li>Suporte no WhatsApp</li>

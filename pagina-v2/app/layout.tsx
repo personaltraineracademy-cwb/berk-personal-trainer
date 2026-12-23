@@ -8,7 +8,7 @@ const texto = Instrument_Sans({ subsets: ["latin"], variable: "--texto", display
 
 export const metadata: Metadata = {
   title: "Coxa Pro 30+ | Berk Personal Trainer",
-  description: "Treino de coxa personalizado para homens, com suporte do Berk no WhatsApp. A partir de R$ 147 por mês.",
+  description: "Treino de coxa personalizado para homens, com suporte do Berk no WhatsApp.",
 };
 
 export const viewport: Viewport = {
