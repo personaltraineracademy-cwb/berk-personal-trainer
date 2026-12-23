@@ -1,6 +1,12 @@
 node_modules/
 .next/
 out/
+home/dist/
 next-env.d.ts
 *.tsbuildinfo
 AGENTS.md
+
+# fora deste repositório
+/quiz/
+/pagina-original/
+/LEIA-ME.txt

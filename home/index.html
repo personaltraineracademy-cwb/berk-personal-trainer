@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Coxa Pro 30+ | Escolha a versão</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+  :root{--noite:#11141B;--giz:#EEF0F2;--aco:#AEB6C3;--laranja:#FF7F0E}
+  *{box-sizing:border-box;margin:0}
+  body{min-height:100vh;display:grid;align-content:center;gap:36px;padding:40px 20px;background:radial-gradient(70% 55% at 50% 0,rgb(255 127 14/.22),transparent) var(--noite);color:var(--giz);font:400 1.0625rem/1.55 "Instrument Sans",system-ui,sans-serif;text-align:center}
+  h1,h2{font-family:Anybody,"Arial Narrow",sans-serif;font-weight:900;font-stretch:66%;line-height:.95;text-transform:uppercase}
+  h1{font-size:clamp(2.6rem,8vw,4.5rem)}
+  header p{margin-top:10px;color:var(--aco)}
+  main{display:grid;gap:24px;width:min(100%,880px);margin:0 auto}
+  a{display:flex;flex-direction:column;overflow:hidden;border-radius:6px 34px 6px 34px;background:#1B202A;color:inherit;text-decoration:none;box-shadow:0 0 0 1px rgb(255 255 255/.12);transition:translate .35s,box-shadow .35s}
+  a:hover,a:focus-visible{translate:0 -6px;box-shadow:0 0 0 2px var(--laranja),0 26px 60px -24px rgb(255 127 14/.8);outline:0}
+  img{display:block;width:100%;height:340px;object-fit:cover}
+  .v1 img{object-position:50% 18%;background:#F2F2F0}
+  .v2 img{object-position:50% 0;padding-top:20px;background:radial-gradient(closest-side,rgb(255 127 14/.55),transparent) #0C0E13}
+  div{flex:1;padding:24px 22px 28px;display:grid;gap:10px;justify-items:center;align-content:start}
+  h2{font-size:2.5rem}
+  div p{color:var(--aco)}
+  span{margin-top:8px;padding:14px 28px;border-radius:6px;background:var(--laranja);color:var(--noite);font-weight:700}
+  @media(min-width:700px){main{grid-template-columns:1fr 1fr}}
+  @media(prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Coxa Pro 30+</h1>
+  <p>Escolha qual versão da página você quer ver.</p>
+</header>
+<main>
+  <a class="v1" href="v1/">
+    <img src="capa.webp" alt="">
+    <div><h2>Versão 1</h2><p>Página feita pelo gestor de tráfego, com layout claro.</p><span>Abrir versão 1</span></div>
+  </a>
+  <a class="v2" href="v2/">
+    <img src="recorte.webp" alt="">
+    <div><h2>Versão 2</h2><p>Novo layout, escuro, com animações e formulário de contato.</p><span>Abrir versão 2</span></div>
+  </a>
+</main>
+</body>
+</html>

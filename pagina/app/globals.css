@@ -1,0 +1,158 @@
+/* Formas: botões são pílulas; fotos e painéis têm raio 26px. Tema único, claro. */
+:root{
+  --fundo:#F2F2F0; --papel:#FFFFFE; --tinta:#1B1A19; --suave:#5C5955; --linha:#D3D1CD; --laranja:#FF7F0E;
+  --raio:26px; --lado:clamp(20px,5vw,64px); --vao:clamp(76px,10vw,136px);
+  --mola:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 var(--fonte),system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--fundo);color:var(--tinta);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.preco{font-stretch:80%;font-weight:750;letter-spacing:-.018em;word-spacing:.07em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(2.6rem,11.4vw,5rem)}
+h3{font-size:1.75rem;line-height:1.05}
+p{text-wrap:pretty}
+.suave{color:var(--suave)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:4px}
+.teste{background:var(--tinta);color:var(--papel);font-size:.8125rem;padding:5px var(--lado)}
+.centro{max-width:1280px;margin:0 auto;padding:0 var(--lado)}
+.secao{padding-top:var(--vao)}
+.foto{border-radius:var(--raio);overflow:hidden;background:var(--linha)}
+.foto img{width:100%;height:100%;object-fit:cover}
+
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;border-radius:99px;background:var(--laranja);color:var(--tinta);font-weight:700;font-size:1.125rem;text-decoration:none;white-space:nowrap;transition:transform .35s var(--mola),background .25s}
+.botao:active{transform:scale(.97)}
+@media(hover:hover){.botao:hover{background:#FF9433}}
+
+/* Abertura: a foto fica livre, sem texto em cima */
+.abertura{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100vh;height:100svh;min-height:600px;max-height:940px;padding-bottom:18px}
+.teste:not([hidden])~main .abertura{height:calc(100svh - 30px)}
+.logo{width:112px;height:auto;margin:13px var(--lado)}
+.abertura .foto{margin:0 10px;min-height:0}
+.abertura .foto img{object-position:50% 12%}
+.dito{padding:20px var(--lado) 0}
+.dito h1{font-size:clamp(2.25rem,11.2vw,5.5rem)}
+.dito p{margin-top:10px;max-width:38ch;line-height:1.4}
+.dito .botao{margin-top:16px;width:100%}
+
+/* Reconhecer: a parte que dói leva marca-texto */
+.frases{list-style:none;padding:0;margin-top:26px}
+.frases li{padding:20px 0;border-top:1px solid var(--linha);font-stretch:86%;font-size:clamp(1.625rem,7vw,3.25rem);font-weight:600;letter-spacing:-.02em;line-height:1.16;text-wrap:balance}
+.frases mark{color:inherit;background:linear-gradient(var(--laranja),var(--laranja)) 0 0/100% 100% no-repeat;border-radius:.2em;padding:0 .18em;margin:0 -.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.reconhecer>p{margin-top:8px;max-width:46ch;font-size:1.125rem}
+
+/* Método: fotos em sequência, passa com o dedo */
+.trilho{list-style:none;display:flex;gap:12px;margin-top:28px;padding:0 var(--lado);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--lado);scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho li{flex:0 0 76%;max-width:340px;scroll-snap-align:start}
+.trilho .foto{aspect-ratio:3/4}
+.trilho h3{margin-top:16px}
+.trilho p{margin-top:6px}
+
+/* Online: bloco de cor */
+.online{margin:var(--vao) 10px 0;border-radius:var(--raio);background:var(--laranja);overflow:hidden}
+.online .texto{padding:40px clamp(18px,5vw,64px) 34px}
+.online ol{list-style:none;padding:0;margin-top:26px}
+.online li{padding:18px 0;border-top:1px solid rgba(27,26,25,.28)}
+.online li p{margin-top:6px;max-width:42ch}
+.online>img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:30% 50%}
+
+/* Berk: duas fotos sobrepostas */
+.colagem{position:relative;padding-bottom:96px}
+.colagem .a{margin:0 calc(var(--lado)*-1 + 10px) 0 15%;aspect-ratio:4/5}
+.colagem .b{position:absolute;left:-7px;bottom:0;width:41%;aspect-ratio:3/4;border:7px solid var(--fundo);border-radius:calc(var(--raio) + 7px)}
+.fala{margin-top:26px}
+.fala>p{margin-top:12px;max-width:40ch;font-size:1.125rem}
+.numeros{display:grid;grid-template-columns:auto auto;justify-content:start;gap:38px;margin-top:26px}
+.numeros b{display:block;font-stretch:80%;font-size:clamp(3.75rem,18vw,6.5rem);font-weight:750;letter-spacing:-.04em;line-height:.95}
+.numeros span{display:block;max-width:13ch;line-height:1.3;margin-top:4px}
+
+/* Planos: lado a lado, sem esconder nenhum */
+.planos{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}
+.plano{border-radius:var(--raio);background:var(--papel);padding:26px 22px 22px;display:flex;flex-direction:column}
+.plano.premium{background:var(--tinta);color:var(--papel)}
+.planos.troca .premium{order:-1}
+.topo{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.topo h3{font-size:2rem}
+.preco{font-size:3.5rem;white-space:nowrap;line-height:.86}
+.preco small{font-size:1rem;font-weight:500;font-stretch:100%;letter-spacing:0}
+.itens{list-style:none;padding:0;margin:24px 0 26px;display:grid;gap:11px}
+.itens li{display:grid;grid-template-columns:22px 1fr;gap:10px;line-height:1.35}
+.itens li::before{content:"";width:7px;height:12px;border:solid var(--laranja);border-width:0 3px 3px 0;transform:rotate(42deg);margin:3px 0 0 6px}
+.plano .botao{width:100%;margin-top:auto}
+.plano:not(.premium) .botao{background:var(--fundo)}
+.plano:not(.premium) .itens li::before{border-color:var(--tinta)}
+.premium :focus-visible,.premium:focus-visible{outline-color:var(--papel)}
+
+/* Dúvidas */
+.duvidas{margin-top:22px;border-bottom:1px solid var(--linha)}
+details{border-top:1px solid var(--linha)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr 20px;gap:18px;align-items:center;padding:20px 2px;font-weight:600;font-size:1.1875rem;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary i{width:20px;height:20px;background:linear-gradient(var(--tinta),var(--tinta)) center/100% 2.5px no-repeat,linear-gradient(var(--tinta),var(--tinta)) center/2.5px 100% no-repeat;transition:transform .45s var(--mola)}
+details[open] summary i{transform:rotate(45deg)}
+details p{padding:0 38px 24px 2px;max-width:60ch;color:var(--suave)}
+
+/* Fecho: ele aponta para o botão */
+.fecho{padding-bottom:40px;text-align:center}
+.fecho p{margin:12px auto 0;max-width:32ch;font-size:1.125rem}
+.fecho .foto{margin:26px auto 0;max-width:560px;aspect-ratio:1.18}
+.fecho .foto img{object-position:50% 100%}
+.fecho .botao{position:relative;margin-top:-29px;box-shadow:0 0 0 8px var(--fundo);width:min(84%,400px)}
+
+.fixo{position:fixed;z-index:3;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));transform:translateY(170%);visibility:hidden;transition:transform .5s var(--mola),visibility .5s}
+.fixo.mostra{transform:none;visibility:visible}
+.fixo .botao{width:100%;background:var(--tinta);color:var(--papel)}
+.fixo :focus-visible{outline-color:var(--laranja)}
+
+@keyframes sobe{from{transform:translateY(20px)}}
+@keyframes chega{from{transform:scale(1.07)}}
+@keyframes marca{from{background-size:0 100%}}
+@media(prefers-reduced-motion:no-preference){
+  .abertura .foto img{animation:chega 1.4s var(--mola) both}
+  .dito>*{animation:sobe .8s var(--mola) both}
+  .js .surge{opacity:0;transform:translateY(26px);transition:opacity .7s var(--mola),transform .7s var(--mola)}
+  .js .surge.visto{opacity:1;transform:none}
+  .js .visto mark{animation:marca .9s .25s var(--mola) both}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media(max-width:350px),(max-height:680px) and (max-width:699px){.dito{padding-top:14px}.dito h1{font-size:2rem}.dito p{font-size:.9375rem;margin-top:8px}.dito .botao{margin-top:12px;min-height:54px}.logo{width:98px;margin-top:10px;margin-bottom:10px}}
+@media(max-width:350px){.topo h3{font-size:1.5rem}.preco{font-size:2.5rem}.plano{padding-left:18px;padding-right:18px}.abertura .foto img{object-position:50% 28%}}
+
+@media(min-width:700px){
+  .dito .botao,.fecho .botao{width:auto}
+  .planos{grid-template-columns:5fr 6fr;align-items:stretch}.planos.troca{grid-template-columns:6fr 5fr}
+  .fecho p{max-width:none}
+  .plano{padding:36px 34px 32px}
+  .preco{font-size:4.5rem}
+  .trilho li{flex-basis:40%}
+}
+@media(min-width:700px){
+  .abertura{grid-template:auto 1fr/minmax(0,1fr) minmax(0,46%);max-width:1440px;margin:0 auto;min-height:620px;padding-bottom:20px}
+  .logo{width:150px;margin:28px var(--lado) 0}
+  .abertura .foto{grid-column:2;grid-row:1/3;margin:20px 20px 0 0}
+  .abertura .foto img{object-position:50% 0}
+  .dito{align-self:center;padding-top:0;padding-bottom:50px}
+  .dito h1{font-size:clamp(2.9rem,6.3vw,5.75rem);max-width:9.5em}
+  .dito p{font-size:1.25rem;margin-top:22px}
+  .dito .botao{margin-top:28px}
+}
+@media(min-width:700px) and (max-width:959px){.abertura{max-height:680px}}
+@media(min-width:960px){
+  .frases{margin-top:44px}.frases li{padding:28px 0}
+  .reconhecer>p{font-size:1.25rem}
+  .trilho{display:grid;grid-template-columns:1.12fr 1fr .9fr;gap:24px;max-width:1280px;margin:44px auto 0;overflow:visible;align-items:start}
+  .trilho li{max-width:none}
+  .trilho li:nth-child(2){margin-top:56px}.trilho li:nth-child(3){margin-top:112px}
+  .online{display:grid;grid-template-columns:1fr 1fr;margin-left:20px;margin-right:20px}
+  .online .texto{padding-top:72px;padding-bottom:64px}
+  .online>img{height:100%;aspect-ratio:auto;object-position:34% 50%}
+  .berk{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,90px);align-items:end}
+  .colagem{padding-bottom:60px}.colagem .a{margin:0 0 0 24%}.colagem .b{width:42%}
+  .fala{padding-bottom:60px}
+  .duvidas-corpo{display:grid;grid-template-columns:4fr 7fr;gap:clamp(40px,6vw,90px);align-items:start}
+  .duvidas{margin-top:0}
+  .fixo{display:none}
+}

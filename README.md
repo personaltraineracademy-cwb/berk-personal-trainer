@@ -1,27 +1,26 @@
 # berk-personal-trainer
 
-Página de vendas **Coxa Pro 30+** (Berk Personal Trainer), em Next.js com exportação estática.
+Páginas de venda **Coxa Pro 30+** (Berk Personal Trainer), em Next.js com exportação estática.
 
-## Rodar e publicar
+| Pasta | O que é |
+| --- | --- |
+| `home/` | Tela inicial com um card para cada versão |
+| `pagina/` | Versão 1, feita pelo gestor de tráfego (detalhes em `pagina/LEIA-ME.md`) |
+| `pagina-v2/` | Versão 2, nova (detalhes e pendências em `pagina-v2/README.md`) |
 
-    npm install
-    npm run dev                      # http://localhost:3000
-    npm run build                    # gera a pasta out/
-    BASE_PATH=/coxa npm run build    # para publicar em uma subpasta
+## Gerar o site completo
 
-Envie o conteúdo de `out/` para a hospedagem. Não precisa de Node no servidor.
+    (cd pagina && npm ci)
+    (cd pagina-v2 && npm ci)
+    node home/build.mjs                  # gera home/dist/
+    BASE_PATH=/coxa node home/build.mjs  # para publicar em uma subpasta
 
-## Pendências antes de rodar anúncios
+Envie o conteúdo de `home/dist/` para a hospedagem: a escolha fica na raiz, a versão 1 em `/v1/` e a versão 2 em `/v2/`.
 
-Tudo em `lib/config.ts`, e é preciso gerar o build de novo depois de alterar.
+## Trabalhar em uma versão
 
-- `produto`: nomenclatura usada em `?produto=` no webhook. **Enquanto estiver vazia, os leads do popup não são salvos**; a pessoa só é redirecionada ao WhatsApp.
-- `pixelId`: ID do Pixel da Meta.
-- Política de privacidade: o popup coleta nome, e-mail e telefone, e a página ainda não tem esse link.
-
-## Links dos anúncios
-
-`?utm_content=01` a `30` troca o título da abertura e entra na mensagem do WhatsApp como "(ref. 01)".
+    cd pagina-v2
+    npm run dev      # http://localhost:3000
 
 ---
 
